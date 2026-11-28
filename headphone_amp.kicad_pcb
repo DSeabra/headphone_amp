@@ -161,7 +161,7 @@
 		)
 		(variant
 			(name "Marshall Condor")
-			(description "Marshall voicing: C36 2n2, C38 6n8, R61 12k, R60 120k, R62-R65 16k, C44/C46 4n7")
+			(description "Marshall voicing: C36 2.2nF, C38 6.8nF, R61 12K, R60 120K, R62-R65 16K, C44/C46 4.7nF")
 		)
 		(variant
 			(name "No Condor")
@@ -24620,7 +24620,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC1G14DBV"
+		(property "Value" "74LVC1G14"
 			(at 0 2.4 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32183,7 +32183,7 @@
 			)
 			(field
 				(name "Value")
-				(value "120k")
+				(value "120K")
 			)
 		)
 		(variant
@@ -32990,7 +32990,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "3n9 C0G"
+		(property "Value" "3.9nF"
 			(at 0 -1.43 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33153,7 +33153,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "4n7 C0G")
+				(value "4.7nF")
 			)
 		)
 		(variant
@@ -33180,7 +33180,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "30k"
+		(property "Value" "30K"
 			(at 0 -1.17 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33554,7 +33554,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "1nF"
 			(at 0 -1.16 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33720,7 +33720,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "220k"
+		(property "Value" "220K"
 			(at 0 -1.17 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33886,7 +33886,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 0 -1.43 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34069,7 +34069,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 0 -1.17 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34233,7 +34233,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "16k")
+				(value "16K")
 			)
 		)
 		(variant
@@ -34648,7 +34648,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 0 -1.17 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34812,7 +34812,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "16k")
+				(value "16K")
 			)
 		)
 		(variant
@@ -34839,7 +34839,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u X7R"
+		(property "Value" "1uF"
 			(at 0 -1.43 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35426,7 +35426,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "3n9 C0G"
+		(property "Value" "3.9nF"
 			(at 0 -1.43 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35589,7 +35589,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "4n7 C0G")
+				(value "4.7nF")
 			)
 		)
 		(variant
@@ -35616,7 +35616,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 0 -1.17 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35780,7 +35780,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "16k")
+				(value "16K")
 			)
 		)
 		(variant
@@ -35807,7 +35807,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10nF"
 			(at 0 -1.17 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36099,7 +36099,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "47n C0G"
+		(property "Value" "47nF"
 			(at 0 -1.68 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36854,7 +36854,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "18k"
+		(property "Value" "18K"
 			(at 0 -1.17 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37018,7 +37018,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "12k")
+				(value "12K")
 			)
 		)
 		(variant
@@ -37045,7 +37045,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "15n C0G"
+		(property "Value" "15nF"
 			(at 0 -1.43 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37208,7 +37208,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "6n8 C0G")
+				(value "6.8nF")
 			)
 		)
 		(variant
@@ -37235,7 +37235,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 0 -1.43 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37418,7 +37418,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 0 -1.17 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37582,7 +37582,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "16k")
+				(value "16K")
 			)
 		)
 		(variant
@@ -38697,7 +38697,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 0 -3.45 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39344,7 +39344,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 0 -1.43 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39535,7 +39535,7 @@
 			(name "Marshall Condor")
 			(field
 				(name "Value")
-				(value "2n2 C0G")
+				(value "2.2nF")
 			)
 		)
 		(variant
@@ -39562,7 +39562,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u X7R 25V"
+		(property "Value" "10uF"
 			(at 0 -1.68 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40103,7 +40103,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "47n C0G"
+		(property "Value" "47nF"
 			(at 0 -1.43 180)
 			(unlocked yes)
 			(layer "B.Fab")

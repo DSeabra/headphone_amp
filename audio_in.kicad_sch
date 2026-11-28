@@ -4034,9 +4034,9 @@
 		)
 		(property "Notes" "Condor bypass link. DNP by default; fitted only in the 'No Condor' variant (with R66 removed)"
 			(at 144.78 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

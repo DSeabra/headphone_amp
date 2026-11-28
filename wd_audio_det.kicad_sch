@@ -2205,7 +2205,7 @@
 		)
 		(uuid "aaacf86e-1154-4b2d-a25f-2d7977237888")
 	)
-	(text "Threshold (set A): VREF = V_LOGIC x R68/(R57+R68) = 2.5 V x 30k/250k = 0.30 V\nTrips when ENV_HOLD > ~0.6 V (R30 = R31 = 470k halve it), ~1.0 V peak at RECOVERY_OUT.\nRev B: the detector is after the Condor, so retune R68 (via R69) from Rev A insert measurements."
+	(text "Threshold (set A): VREF = V_LOGIC x R68/(R57+R68) = 2.5 V x 30K/250K = 0.30 V\nTrips when ENV_HOLD > ~0.6 V (R30 = R31 = 470K halve it), ~1.0 V peak at RECOVERY_OUT.\nRev B: the detector is after the Condor, so retune R68 (via R69) from Rev A insert measurements."
 		(exclude_from_sim no)
 		(at 199.39 157.48 0)
 		(effects
@@ -2215,7 +2215,7 @@
 		)
 		(uuid "54adc09b-9771-4fee-a70f-95cd3a4876c2")
 	)
-	(text "Envelope Detector (set A: R30 = R31 = 470k)\nTap = RECOVERY_OUT, i.e. after the Condor and the x3 stage"
+	(text "Envelope Detector (set A: R30 = R31 = 470K)\nTap = RECOVERY_OUT, i.e. after the Condor and the x3 stage"
 		(exclude_from_sim no)
 		(at 110.49 58.42 0)
 		(effects
@@ -3295,6 +3295,7 @@
 		)
 		(property "Description" ""
 			(at 219.71 90.17 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3372,6 +3373,7 @@
 		)
 		(property "Description" ""
 			(at 204.47 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3414,7 +3416,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220k"
+		(property "Value" "220K"
 			(at 171.704 112.014 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3447,7 +3449,7 @@
 				)
 			)
 		)
-		(property "Description" "VREF divider top (set A: 220k)"
+		(property "Description" "VREF divider top (set A: 220K)"
 			(at 179.07 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3607,6 +3609,7 @@
 		)
 		(property "Description" ""
 			(at 194.31 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3684,6 +3687,7 @@
 		)
 		(property "Description" ""
 			(at 186.69 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3999,7 +4003,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "30k"
+		(property "Value" "30K"
 			(at 181.61 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4032,7 +4036,7 @@
 				)
 			)
 		)
-		(property "Description" "VREF divider bottom (set A: 30k). Lower value = lower threshold"
+		(property "Description" "VREF divider bottom (set A: 30K). Lower value = lower threshold"
 			(at 179.07 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4464,7 +4468,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "1nF"
 			(at 189.738 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +4501,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional IN+ filter (DNP). 1n with R30||R31 = 235k gives tau ~0.24 ms"
+		(property "Description" "Optional IN+ filter (DNP). 1nF with R30||R31 = 235K gives tau ~0.24 ms"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4812,7 +4816,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10nF"
 			(at 196.215 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,7 +4849,7 @@
 				)
 			)
 		)
-		(property "Description" "VREF filter"
+		(property "Description" "VREF filter. 10 nF ±5% 50V Ceramic Capacitor NP0 0402 (1005 Metric)"
 			(at 194.31 128.27 0)
 			(hide yes)
 			(show_name no)

@@ -1460,7 +1460,7 @@
 		)
 		(uuid "bed9bb08-7008-4cf4-92f4-d28438aed46e")
 	)
-	(text "DESIGN VARIANTS (pick in the toolbar's variant drop-down):\n  Standard Condor  - stock values (same as the default).\n  Marshall Condor  - C36 2n2 / C38 6n8 (much shallower notch), R61 12k, R60 120k, R62-R65 16k, C44/C46 4n7.\n  No Condor        - bypass: R56 (Audio Input sheet) fitted; U10, R58-R67 and C36/C38/C41-C46 DNP. Never fit R56 with R66 fitted.\nOTHER VALUE SWAPS: notch shallower C36/C38 1n5/10n. Bass C41/C42 56n-68n more, 33n-39n less. Treble R62-R65 18k more, 27k less.\nC41/C42: a class-1 (C0G/U2J) 47n only comes in 0805 - C41 still needs its footprint changed from 0603.\nU10 alt: OPA4197IPW (same pinout, 1 mA/ch). Its input-pair handover at (V+)-3 V = VMID+1.6 V is outside the ~+/-1.4 V post-clipper swing here, so it works at this position; OPA1679 is quieter."
+	(text "DESIGN VARIANTS (pick in the toolbar's variant drop-down):\n  Standard Condor  - stock values (same as the default).\n  Marshall Condor  - C36 2.2nF / C38 6.8nF (much shallower notch), R61 12K, R60 120K, R62-R65 16K, C44/C46 4.7nF.\n  No Condor        - bypass: R56 (Audio Input sheet) fitted; U10, R58-R67 and C36/C38/C41-C46 DNP. Never fit R56 with R66 fitted.\nOTHER VALUE SWAPS: notch shallower C36/C38 1.5nF/10nF. Bass C41/C42 56nF-68nF more, 33nF-39nF less. Treble R62-R65 18K more, 27K less.\nC41/C42: a class-1 (C0G/U2J) 47nF only comes in 0805 - C41 still needs its footprint changed from 0603.\nU10 alt: OPA4197IPWR (same pinout, 1 mA/ch). Its input-pair handover at (V+)-3 V = VMID+1.6 V is outside the ~+/-1.4 V post-clipper swing here, so it works at this position; OPA1679 is quieter."
 		(exclude_from_sim no)
 		(at 15.24 176.53 0)
 		(effects
@@ -2774,7 +2774,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 158.75 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,8 +2806,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "22 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 158.75 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2816,7 +2817,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP1 (Marshall 16k)"
+		(property "Notes" "LP1 (Marshall: 16K)"
 			(at 158.75 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2842,7 +2843,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16k"))
+						(field (name "Value") (value "16K"))
+						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
 					)
 				)
 			)
@@ -2948,7 +2950,7 @@
 				)
 			)
 		)
-		(property "Value" "18k"
+		(property "Value" "18K"
 			(at 130.81 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,8 +2982,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "18 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 130.81 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2990,7 +2993,7 @@
 				)
 			)
 		)
-		(property "Notes" "HP feedback (Marshall 12k)"
+		(property "Notes" "HP feedback (Marshall: 12K)"
 			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3016,7 +3019,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "12k"))
+						(field (name "Value") (value "12K"))
+						(field (name "Description") (value "12 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
 					)
 				)
 			)
@@ -3120,7 +3124,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 166.37 78.232 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3152,8 +3156,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "22 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 166.37 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3162,7 +3167,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP1 (Marshall 16k)"
+		(property "Notes" "LP1 (Marshall: 16K)"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3188,7 +3193,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16k"))
+						(field (name "Value") (value "16K"))
+						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
 					)
 				)
 			)
@@ -3215,7 +3221,7 @@
 				)
 			)
 		)
-		(property "Value" "47n C0G"
+		(property "Value" "47nF"
 			(at 112.776 82.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3247,8 +3253,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "47 nF ±5% 50V Ceramic Capacitor U2J 0805 (2012 Metric)"
 			(at 113.03 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3257,7 +3264,7 @@
 				)
 			)
 		)
-		(property "Notes" "Sallen-Key HP. 47n class-1 only exists in 0805: change footprint"
+		(property "Notes" "Sallen-Key HP. 47nF class-1 only exists in 0805: change footprint"
 			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3308,7 +3315,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 185.42 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3344,6 +3351,7 @@
 		)
 		(property "Description" ""
 			(at 182.88 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3352,7 +3360,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
+		(property "Notes" "Quad audio op-amp OPA1679IPWR (alt: OPA4197IPWR, also OK at this position)"
 			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3439,7 +3447,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 229.87 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3475,6 +3483,7 @@
 		)
 		(property "Description" ""
 			(at 227.33 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3483,7 +3492,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
+		(property "Notes" "Quad audio op-amp OPA1679IPWR (alt: OPA4197IPWR, also OK at this position)"
 			(at 227.33 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3569,7 +3578,7 @@
 				)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 66.802 59.436 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3601,8 +3610,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 63.5 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3611,7 +3621,7 @@
 				)
 			)
 		)
-		(property "Notes" "Bridged-T bridge cap (Marshall variant: 2n2; shallower: 1n5)"
+		(property "Notes" "Bridged-T bridge cap (Marshall: 2.2nF; shallower: 1.5nF)"
 			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3637,7 +3647,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "2n2 C0G"))
+						(field (name "Value") (value "2.2nF"))
+						(field (name "Description") (value "2.2 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
 					)
 				)
 			)
@@ -3666,7 +3677,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 213.36 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3699,8 +3710,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 215.9 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3759,7 +3771,7 @@
 				)
 			)
 		)
-		(property "Value" "47n C0G"
+		(property "Value" "47nF"
 			(at 125.222 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3791,8 +3803,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "47 nF ±5% 50V Ceramic Capacitor U2J 0805 (2012 Metric)"
 			(at 123.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4024,8 +4037,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "120k"))
-						(field (name "Description") (value "120 kOhms 1% 0402 - InvenTree part TBD"))
+						(field (name "Value") (value "120K"))
+						(field (name "Description") (value "120 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) - InvenTree part TBD"))
 						(field (name "IPN") (value "TBD"))
 						(field (name "InvenTree") (value "TBD"))
 						(field (name "Part URL") (value "TBD"))
@@ -4252,7 +4265,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 58.42 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4288,6 +4301,7 @@
 		)
 		(property "Description" ""
 			(at 55.88 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4296,7 +4310,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
+		(property "Notes" "Quad audio op-amp OPA1679IPWR (alt: OPA4197IPWR, also OK at this position)"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4497,7 +4511,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 210.82 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4529,8 +4543,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "22 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 210.82 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4539,7 +4554,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP2 (Marshall 16k)"
+		(property "Notes" "LP2 (Marshall: 16K)"
 			(at 210.82 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4580,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16k"))
+						(field (name "Value") (value "16K"))
+						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
 					)
 				)
 			)
@@ -4593,7 +4609,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 142.24 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4629,6 +4645,7 @@
 		)
 		(property "Description" ""
 			(at 139.7 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4637,7 +4654,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
+		(property "Notes" "Quad audio op-amp OPA1679IPWR (alt: OPA4197IPWR, also OK at this position)"
 			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4802,7 +4819,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u X7R"
+		(property "Value" "1uF"
 			(at 125.73 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4835,8 +4852,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0603 (1608 Metric)"
 			(at 123.19 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5003,8 +5021,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 243.84 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5259,7 +5278,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u X7R 25V"
+		(property "Value" "10uF"
 			(at 78.74 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5292,8 +5311,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "10 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 76.2 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5427,7 +5447,7 @@
 				)
 			)
 		)
-		(property "Value" "3n9 C0G"
+		(property "Value" "3.9nF"
 			(at 223.266 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5459,8 +5479,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "3.9 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 217.17 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5469,7 +5490,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP2 feedback (Marshall 4n7)"
+		(property "Notes" "LP2 feedback (Marshall: 4.7nF)"
 			(at 217.17 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5495,7 +5516,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "4n7 C0G"))
+						(field (name "Value") (value "4.7nF"))
+						(field (name "Description") (value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
 					)
 				)
 			)
@@ -5522,7 +5544,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA1679IPW"
+		(property "Value" "OPA1679"
 			(at 88.392 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5557,6 +5579,7 @@
 		)
 		(property "Description" ""
 			(at 91.44 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5565,7 +5588,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
+		(property "Notes" "Quad audio op-amp OPA1679IPWR (alt: OPA4197IPWR, also OK at this position)"
 			(at 91.44 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5651,7 +5674,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "22K"
 			(at 200.66 81.026 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5683,8 +5706,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "22 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 200.66 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5693,7 +5717,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP2 (Marshall 16k)"
+		(property "Notes" "LP2 (Marshall: 16K)"
 			(at 200.66 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5719,7 +5743,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16k"))
+						(field (name "Value") (value "16K"))
+						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
 					)
 				)
 			)
@@ -5748,7 +5773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15n C0G"
+		(property "Value" "15nF"
 			(at 71.12 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5781,8 +5806,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "15 nF ±5% 25V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 68.58 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5791,7 +5817,7 @@
 				)
 			)
 		)
-		(property "Notes" "Bridged-T shunt cap (Marshall variant: 6n8; shallower: 10n)"
+		(property "Notes" "Bridged-T shunt cap (Marshall: 6.8nF; shallower: 10nF)"
 			(at 68.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5817,7 +5843,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "6n8 C0G"))
+						(field (name "Value") (value "6.8nF"))
+						(field (name "Description") (value "6.8 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
 					)
 				)
 			)
@@ -5846,7 +5873,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1n C0G"
+		(property "Value" "1nF"
 			(at 170.18 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,8 +5906,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 172.72 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5939,7 +5967,7 @@
 				)
 			)
 		)
-		(property "Value" "3n9 C0G"
+		(property "Value" "3.9nF"
 			(at 173.99 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,8 +5999,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "3.9 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
 			(at 173.99 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5981,7 +6010,7 @@
 				)
 			)
 		)
-		(property "Notes" "LP1 feedback (Marshall 4n7)"
+		(property "Notes" "LP1 feedback (Marshall: 4.7nF)"
 			(at 173.99 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6007,7 +6036,8 @@
 						(dnp yes)
 					)
 					(variant (name "Marshall Condor")
-						(field (name "Value") (value "4n7 C0G"))
+						(field (name "Value") (value "4.7nF"))
+						(field (name "Description") (value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
 					)
 				)
 			)
