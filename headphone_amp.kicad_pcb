@@ -154,6 +154,20 @@
 	(property "PCB_IPN" "002-0001B")
 	(property "PROJECT_NAME" "Portable Headphone Amp")
 	(property "REVISION" "B1")
+	(variants
+		(variant
+			(name "Standard Condor")
+			(description "runoffgroove Condor cab sim, stock values (same as the default)")
+		)
+		(variant
+			(name "Marshall Condor")
+			(description "Marshall voicing: C36 2n2, C38 6n8, R61 12k, R60 120k, R62-R65 16k, C44/C46 4n7")
+		)
+		(variant
+			(name "No Condor")
+			(description "Cab sim bypassed: R56 fitted; U10, R58-R67, C36/C38/C41-C46 DNP (Rev A voicing)")
+		)
+	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0076d14e-b7c7-45c0-9b2b-db5355065a67")
@@ -31923,6 +31937,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -32144,6 +32162,33 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Description")
+				(value "120 kOhms 1% 0402 - InvenTree part TBD")
+			)
+			(field
+				(name "IPN")
+				(value "TBD")
+			)
+			(field
+				(name "InvenTree")
+				(value "TBD")
+			)
+			(field
+				(name "Part URL")
+				(value "TBD")
+			)
+			(field
+				(name "Value")
+				(value "120k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -32755,6 +32800,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -33099,6 +33148,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "4n7 C0G")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -33985,6 +34045,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -34164,6 +34228,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "16k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
@@ -34732,6 +34807,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "16k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -35499,6 +35585,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "4n7 C0G")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -35678,6 +35775,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "16k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -36150,6 +36258,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -36357,6 +36469,10 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp no)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -36898,6 +37014,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "12k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
@@ -37076,6 +37203,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "6n8 C0G")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -37256,6 +37394,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -37435,6 +37577,17 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "16k")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -37643,6 +37796,10 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -38979,6 +39136,10 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
@@ -39158,6 +39319,10 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -39366,6 +39531,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(variant
+			(name "Marshall Condor")
+			(field
+				(name "Value")
+				(value "2n2 C0G")
+			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "B.Cu")
@@ -39386,7 +39562,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u X5R 25V"
+		(property "Value" "10u X7R 25V"
 			(at 0 -1.68 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40085,6 +40261,10 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(variant
+			(name "No Condor")
+			(dnp yes)
 		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"

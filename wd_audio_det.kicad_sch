@@ -2205,9 +2205,9 @@
 		)
 		(uuid "aaacf86e-1154-4b2d-a25f-2d7977237888")
 	)
-	(text "Threshold Adj\nLab: Tune"
+	(text "Threshold (set A): VREF = V_LOGIC x R68/(R57+R68) = 2.5 V x 30k/250k = 0.30 V\nTrips when ENV_HOLD > ~0.6 V (R30 = R31 = 470k halve it), ~1.0 V peak at RECOVERY_OUT.\nRev B: the detector is after the Condor, so retune R68 (via R69) from Rev A insert measurements."
 		(exclude_from_sim no)
-		(at 138.684 61.722 0)
+		(at 199.39 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2215,9 +2215,9 @@
 		)
 		(uuid "54adc09b-9771-4fee-a70f-95cd3a4876c2")
 	)
-	(text "Envelope Detector"
+	(text "Envelope Detector (set A: R30 = R31 = 470k)\nTap = RECOVERY_OUT, i.e. after the Condor and the x3 stage"
 		(exclude_from_sim no)
-		(at 110.49 61.214 0)
+		(at 110.49 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2225,9 +2225,9 @@
 		)
 		(uuid "80b258bc-5b21-4867-a7f6-1f7e60ce134f")
 	)
-	(text "Comparator"
+	(text "Comparator (TLV7011, push-pull, active high = audio present)"
 		(exclude_from_sim no)
-		(at 225.552 146.304 0)
+		(at 199.39 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2952,7 +2952,7 @@
 				)
 			)
 		)
-		(property "Description" "Comparator, push-pull. TLV7021 (open-drain) also fits: then fit R4."
+		(property "Description" "Comparator, push-pull (TLV7011). Open-drain TLV7021 is NOT supported on this board (no pull-up footprint)"
 			(at 207.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3447,7 +3447,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "VREF divider top (set A: 220k)"
 			(at 179.07 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3951,7 +3951,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Lab tune link in series with R68 (0R = set A)"
 			(at 179.07 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4032,7 +4032,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "VREF divider bottom (set A: 30k). Lower value = lower threshold"
 			(at 179.07 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4416,7 +4416,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Hysteresis, OUT to IN+ (set A: 4.7M)"
 			(at 207.01 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4497,7 +4497,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional IN+ filter"
+		(property "Description" "Optional IN+ filter (DNP). 1n with R30||R31 = 235k gives tau ~0.24 ms"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4823,7 +4823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 194.31 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4845,7 +4845,7 @@
 				)
 			)
 		)
-		(property "Description" "Cref"
+		(property "Description" "VREF filter"
 			(at 194.31 128.27 0)
 			(hide yes)
 			(show_name no)

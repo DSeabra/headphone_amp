@@ -797,7 +797,20 @@
       }
     ],
     "used_designators": "#FLG6,#FLG9-12,#FLG14,#PWR5,#PWR15-16,#PWR18-20,#PWR23-25,#PWR27-28,#PWR47-49,#PWR54-56,#PWR61,#PWR92,#PWR99-122,C1-7,C20-21,C25,C36-49,D3-4,D8-11,FB3,J2,J4,J7,J9,J11-12,JP1-2,R10-16,R18,R29-31,R56-71,TP1-3,U9-12",
-    "variants": []
+    "variants": [
+      {
+        "description": "Marshall voicing: C36 2n2, C38 6n8, R61 12k, R60 120k, R62-R65 16k, C44/C46 4n7",
+        "name": "Marshall Condor"
+      },
+      {
+        "description": "Cab sim bypassed: R56 fitted; U10, R58-R67, C36/C38/C41-C46 DNP (Rev A voicing)",
+        "name": "No Condor"
+      },
+      {
+        "description": "runoffgroove Condor cab sim, stock values (same as the default)",
+        "name": "Standard Condor"
+      }
+    ]
   },
   "sheets": [
     [

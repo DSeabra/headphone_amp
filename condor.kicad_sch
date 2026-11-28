@@ -1449,9 +1449,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "STAGES (runoffgroove Condor, JFET gain stage omitted):\nR58/R59/R18 + C36/C38(+C21): bridged-T notch ~400 Hz (Jensen P10R dip); R18 also gives the +6 dB HF shelf and biases U10A.\nC41/C42/R60/R61 + U10B: Sallen-Key HP, f0 ~80 Hz, Q 1.18 (cab low-end rolloff + ~95 Hz bump).\nR62-R65/C43-C46 + U10C/U10D: two Sallen-Key LPs, f0 3.66 kHz, Q 0.99 each (peak ~2.6 kHz, steep top cut)."
+	(text "STAGES (runoffgroove Condor, JFET gain stage omitted). Sits between the drive stage (C6) and the x3 recovery stage (R15):\nR58/R59/R67 + C36/C38: bridged-T notch ~410 Hz (Jensen P10R dip). R67 sets the +6 dB HF shelf and biases U10A (pin 3).\nC41/C42/R60/R61 + U10D: Sallen-Key HP, f0 ~80 Hz, Q 1.18 (cab low-end rolloff + ~95 Hz bump).\nR62-R63/C43-C44 + U10C, R64-R65/C45-C46 + U10B: two Sallen-Key LPs, f0 3.66 kHz, Q 0.99 each (peak ~2.8 kHz, steep top cut).\nR66 isolates U10B from the recovery-stage input. C37/C39 decouple V+F at U10; C40 (DNP) is optional local V_MID decoupling."
 		(exclude_from_sim no)
-		(at 26.924 114.3 0)
+		(at 26.924 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1460,9 +1460,9 @@
 		)
 		(uuid "bed9bb08-7008-4cf4-92f4-d28438aed46e")
 	)
-	(text "BUILD OPTIONS:\nNotch depth: stock C36 1n / C38 15n.  Shallower: 1n5 / 10n.  Much shallower (Marshall): 2n2 / 6n8.\nMarshall voicing: + R61 12k, R60 120k, R62-R65 16k (15k/18k), C44/C46 4n7.  Bass: C41/C42 56n-68n more, 33n-39n less.  Treble: R62-R65 18k more, 27k less.\nU10 alt: OPA4197IPW (same pinout, 1 mA/ch) - but its input-pair handover sits at (V+)-3 V = VMID+1.6 V, inside the signal swing."
+	(text "DESIGN VARIANTS (pick in the toolbar's variant drop-down):\n  Standard Condor  - stock values (same as the default).\n  Marshall Condor  - C36 2n2 / C38 6n8 (much shallower notch), R61 12k, R60 120k, R62-R65 16k, C44/C46 4n7.\n  No Condor        - bypass: R56 (Audio Input sheet) fitted; U10, R58-R67 and C36/C38/C41-C46 DNP. Never fit R56 with R66 fitted.\nOTHER VALUE SWAPS: notch shallower C36/C38 1n5/10n. Bass C41/C42 56n-68n more, 33n-39n less. Treble R62-R65 18k more, 27k less.\nC41/C42: a class-1 (C0G/U2J) 47n only comes in 0805 - C41 still needs its footprint changed from 0603.\nU10 alt: OPA4197IPW (same pinout, 1 mA/ch). Its input-pair handover at (V+)-3 V = VMID+1.6 V is outside the ~+/-1.4 V post-clipper swing here, so it works at this position; OPA1679 is quieter."
 		(exclude_from_sim no)
-		(at 15.24 171.704 0)
+		(at 15.24 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2746,6 +2746,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R59")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -2835,6 +2838,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R62")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "16k"))
+					)
 				)
 			)
 		)
@@ -3003,6 +3012,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R61")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "12k"))
+					)
 				)
 			)
 		)
@@ -3169,82 +3184,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R63")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 45.72 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "61a94435-95b1-4607-9b9a-a83dfbcca411")
-		(property "Reference" "#FLG010"
-			(at 45.72 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 45.72 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "56807e4a-bba6-4dfa-863b-fa76df9aba27")
-		)
-		(instances
-			(project "headphone_amp"
-				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
-					(reference "#FLG010")
-					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "16k"))
+					)
 				)
 			)
 		)
@@ -3312,7 +3257,7 @@
 				)
 			)
 		)
-		(property "Notes" "Sallen-Key HP"
+		(property "Notes" "Sallen-Key HP. 47n class-1 only exists in 0805: change footprint"
 			(at 113.03 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3334,6 +3279,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C41")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -3404,7 +3352,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW)"
+		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
 			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3462,6 +3410,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 3)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -3532,7 +3483,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW)"
+		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
 			(at 227.33 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3590,6 +3541,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 2)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -3657,7 +3611,7 @@
 				)
 			)
 		)
-		(property "Notes" "Bridged-T bridge cap (shallower notch: 1n5 or 2n2)"
+		(property "Notes" "Bridged-T bridge cap (Marshall variant: 2n2; shallower: 1n5)"
 			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3679,6 +3633,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C36")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "2n2 C0G"))
+					)
 				)
 			)
 		)
@@ -3771,82 +3731,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C45")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 130.81 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b8c5ebc-99ef-443c-bd3b-63242f30e081")
-		(property "Reference" "#FLG014"
-			(at 130.81 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 130.81 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 130.81 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "973726f7-95a9-4c3f-8a29-1a5fb46782c3")
-		)
-		(instances
-			(project "headphone_amp"
-				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
-					(reference "#FLG014")
-					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -3936,6 +3823,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C42")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -4130,6 +4020,16 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R60")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "120k"))
+						(field (name "Description") (value "120 kOhms 1% 0402 - InvenTree part TBD"))
+						(field (name "IPN") (value "TBD"))
+						(field (name "InvenTree") (value "TBD"))
+						(field (name "Part URL") (value "TBD"))
+					)
 				)
 			)
 		)
@@ -4245,6 +4145,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R67")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -4393,7 +4296,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW)"
+		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4451,6 +4354,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 5)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -4655,6 +4561,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R65")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "16k"))
+					)
 				)
 			)
 		)
@@ -4725,7 +4637,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW)"
+		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
 			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4783,6 +4695,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 4)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -5098,7 +5013,7 @@
 				)
 			)
 		)
-		(property "Notes" "Output isolation (cable/pot capacitance)"
+		(property "Notes" "Output isolation into the recovery stage (R15). DNP in 'No Condor' (bypass via R56)"
 			(at 243.84 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5120,6 +5035,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R66")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -5311,6 +5229,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R58")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -5338,7 +5259,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u X5R 25V"
+		(property "Value" "10u X7R 25V"
 			(at 78.74 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5302,7 @@
 				)
 			)
 		)
-		(property "Notes" "Bulk decoupling at power entry"
+		(property "Notes" "Bulk decoupling for U10 on V+F. Murata GRM21BZ71E106KE15L (X7R 25V 0805)"
 			(at 76.2 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5570,6 +5491,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C46")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "4n7 C0G"))
+					)
 				)
 			)
 		)
@@ -5638,7 +5565,7 @@
 				)
 			)
 		)
-		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW)"
+		(property "Notes" "Quad audio op-amp (alt: OPA4197IPW, also OK at this position)"
 			(at 91.44 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5696,6 +5623,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -5785,6 +5715,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R64")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "16k"))
+					)
 				)
 			)
 		)
@@ -5855,7 +5791,7 @@
 				)
 			)
 		)
-		(property "Notes" "Bridged-T shunt cap (shallower notch: 10n or 6n8)"
+		(property "Notes" "Bridged-T shunt cap (Marshall variant: 6n8; shallower: 10n)"
 			(at 68.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5877,6 +5813,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C38")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "6n8 C0G"))
+					)
 				)
 			)
 		)
@@ -5969,6 +5911,9 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C43")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -6058,6 +6003,12 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C44")
 					(unit 1)
+					(variant (name "No Condor")
+						(dnp yes)
+					)
+					(variant (name "Marshall Condor")
+						(field (name "Value") (value "4n7 C0G"))
+					)
 				)
 			)
 		)
