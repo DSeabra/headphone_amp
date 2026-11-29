@@ -3000,16 +3000,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "EN turns the OPA1622 on at V_MID + 0.82 V (~5.2 V). About 5 uA flows into EN through R48,\nso EN parks ~0.5 V below V+. While PG is low, D11 + R18 hold EN low (switch-off shriek fix)."
-		(exclude_from_sim no)
-		(at 175.26 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6b2f6a1e-4c1d-4b8e-9a51-2d7f0c3e8a11")
-	)
 	(text "Optional Zobel network (DNP by default, tune in lab)"
 		(exclude_from_sim no)
 		(at 186.182 92.71 0)
@@ -3029,6 +3019,16 @@
 			)
 		)
 		(uuid "3950b40d-8211-4b0c-8ae9-1fe30bf07067")
+	)
+	(text "EN turns the OPA1622 on at V_MID + 0.82 V (~5.2 V). About 5 uA flows into EN through R48,\nso EN parks ~0.5 V below V+. While PG is low, D11 + R18 hold EN low (switch-off shriek fix)."
+		(exclude_from_sim no)
+		(at 175.26 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6b2f6a1e-4c1d-4b8e-9a51-2d7f0c3e8a11")
 	)
 	(text "Optional Zobel network (DNP by default, tune in lab)"
 		(exclude_from_sim no)
@@ -5139,6 +5139,17 @@
 				)
 			)
 		)
+		(property "Description" "562 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
+			(at 57.15 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Notes" "Shriek fix: pulls EN low through D11 while PG is low. Yageo RC0402FR-07562RL; InvenTree part TBD"
 			(at 57.15 54.61 0)
 			(hide yes)
@@ -5150,8 +5161,19 @@
 				)
 			)
 		)
-		(property "Description" "562 Ohms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
-			(at 57.15 54.61 0)
+		(property "MFG" "Yageo"
+			(at 57.15 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-07562RL"
+			(at 57.15 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

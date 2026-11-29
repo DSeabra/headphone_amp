@@ -637,7 +637,7 @@
     },
     "bom_presets": [],
     "bom_settings": {
-      "exclude_dnp": true,
+      "exclude_dnp": false,
       "fields_ordered": [
         {
           "group_by": false,
@@ -652,7 +652,7 @@
           "show": true
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Value",
           "name": "Value",
           "show": true
@@ -697,13 +697,13 @@
           "group_by": false,
           "label": "MFG",
           "name": "MFG",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "PN",
           "name": "PN",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -748,12 +748,12 @@
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R14",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
-      "sort_asc": false,
-      "sort_field": "IPN"
+      "sort_asc": true,
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -796,7 +796,7 @@
         "uuid": "62ffec33-ae93-49a8-bfe6-566578dd8e82"
       }
     ],
-    "used_designators": "#FLG6,#FLG9-12,#FLG14,#PWR5,#PWR15-16,#PWR18-20,#PWR23-25,#PWR27-28,#PWR47-49,#PWR54-56,#PWR61,#PWR92,#PWR99-122,C1-7,C20-21,C25,C36-49,D3-4,D8-11,FB3,J2,J4,J7,J9,J11-12,JP1-2,R10-16,R18,R29-31,R56-71,TP1-3,U9-12",
+    "used_designators": "#FLG6,#FLG9-12,#FLG14,#PWR5,#PWR15-16,#PWR18-20,#PWR23-25,#PWR27-28,#PWR47-49,#PWR54-56,#PWR61,#PWR92,#PWR99-122,C1-7,C20-21,C25,C36-50,D3-4,D8-11,FB3,J2,J4,J7,J9,J11-12,JP1-2,R10-16,R18,R29-31,R56-74,TP1-22,U9-12",
     "variants": [
       {
         "description": "Marshall voicing: C36 2.2nF, C38 6.8nF, R61 12K, R60 120K, R62-R65 16K, C44/C46 4.7nF",

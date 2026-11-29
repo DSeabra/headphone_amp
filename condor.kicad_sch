@@ -1472,18 +1472,6 @@
 		(uuid "c4ba9029-4a32-482a-ba02-8c38f7f36dbd")
 	)
 	(junction
-		(at 130.81 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "005a64e2-d806-493e-8508-053e1e8f62d7")
-	)
-	(junction
-		(at 116.84 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "113925aa-aabe-42d8-94a1-4c4961f6f8a6")
-	)
-	(junction
 		(at 63.5 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1514,12 +1502,6 @@
 		(uuid "2ee696d1-e97f-4ebf-bc53-e182de432f43")
 	)
 	(junction
-		(at 45.72 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "451ad19c-a56f-410c-bc2d-be15a6336ab2")
-	)
-	(junction
 		(at 53.34 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1536,6 +1518,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7781c25b-e5ec-4799-8d0f-3c252538da77")
+	)
+	(junction
+		(at 116.84 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84fba98e-dfe7-4c13-944e-ddab0ae91a15")
 	)
 	(junction
 		(at 215.9 83.82)
@@ -1625,7 +1613,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 134.62) (xy 130.81 134.62)
+			(xy 123.19 134.62) (xy 144.78 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1955,16 +1943,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 134.62) (xy 144.78 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c10da88-2171-44b5-8371-bf6cf0ccc6e0")
-	)
-	(wire
-		(pts
 			(xy 149.86 88.9) (xy 149.86 81.28)
 		)
 		(stroke
@@ -2022,16 +2000,6 @@
 			(type default)
 		)
 		(uuid "8204c707-96ac-4592-b35e-f60c5a8ccbf3")
-	)
-	(wire
-		(pts
-			(xy 45.72 134.62) (xy 53.34 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84d0f9cd-a7c3-461e-b514-766849735661")
 	)
 	(wire
 		(pts
@@ -2405,7 +2373,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 134.62) (xy 45.72 134.62)
+			(xy 30.48 134.62) (xy 53.34 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2746,7 +2714,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R59")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -2828,6 +2797,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 158.75 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0722KL"
+			(at 158.75 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4d97cba-694a-4820-9391-399ba4abb670")
 		)
@@ -2839,12 +2830,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R62")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-0716KL")
+						)
+						(field
+							(name "Value")
+							(value "16K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16K"))
-						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -3004,6 +3007,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 130.81 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" " RC0402FR-0718KL"
+			(at 130.81 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6b37bc2-4706-4398-b65f-2c0d6f538767")
 		)
@@ -3015,12 +3040,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R61")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "12 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-0712KL")
+						)
+						(field
+							(name "Value")
+							(value "12K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "12K"))
-						(field (name "Description") (value "12 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -3178,6 +3215,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 166.37 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0722KL"
+			(at 166.37 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11eb1535-a9c5-4b16-9df0-732e6820ac22")
 		)
@@ -3189,104 +3248,23 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R63")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-0716KL")
+						)
+						(field
+							(name "Value")
+							(value "16K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16K"))
-						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 113.03 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "650b838a-bf37-494a-b47b-a281fe7ca329")
-		(property "Reference" "C41"
-			(at 113.03 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47nF"
-			(at 112.776 82.296 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 113.03 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47 nF ±5% 50V Ceramic Capacitor U2J 0805 (2012 Metric)"
-			(at 113.03 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Notes" "Sallen-Key HP. 47nF class-1 only exists in 0805: change footprint"
-			(at 113.03 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72dc7ae5-8b29-4ad4-86a2-125303acefef")
-		)
-		(pin "2"
-			(uuid "13ce3dd8-066d-4570-bc81-4b62e68a6242")
-		)
-		(instances
-			(project "headphone_amp"
-				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
-					(reference "C41")
-					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -3371,6 +3349,28 @@
 				)
 			)
 		)
+		(property "MFG" "Texas Instruments"
+			(at 182.88 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA1679IPWR"
+			(at 182.88 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "942c28b2-c283-46a6-bdc3-d559e71179ea")
 		)
@@ -3418,7 +3418,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 3)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -3503,6 +3504,28 @@
 				)
 			)
 		)
+		(property "MFG" "Texas Instruments"
+			(at 227.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA1679IPWR"
+			(at 227.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "38ef2462-d566-4c0b-b5af-ff54eb44a74a")
 		)
@@ -3550,7 +3573,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 2)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -3632,6 +3656,28 @@
 				)
 			)
 		)
+		(property "PN" "GRM1885C1H102JA01D"
+			(at 63.5 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Murata"
+			(at 63.5 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ea43ffd-6be4-4242-b670-1090e3a97153")
 		)
@@ -3643,12 +3689,28 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C36")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "2.2 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
+						)
+						(field
+							(name "MFG")
+							(value "Kemet")
+						)
+						(field
+							(name "PN")
+							(value "C0603C222J5GACTU")
+						)
+						(field
+							(name "Value")
+							(value "2.2nF")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "2.2nF"))
-						(field (name "Description") (value "2.2 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -3732,6 +3794,28 @@
 				)
 			)
 		)
+		(property "PN" "GRM1885C1H102JA01D"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Murata"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3573ef8a-2f4b-43f3-b851-57f3d741a7ff")
 		)
@@ -3743,7 +3827,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C45")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -3772,7 +3857,7 @@
 			)
 		)
 		(property "Value" "47nF"
-			(at 125.222 74.93 90)
+			(at 123.19 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3825,6 +3910,28 @@
 				)
 			)
 		)
+		(property "MFG" "Murata"
+			(at 123.19 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM21B7U1H473JA01L"
+			(at 123.19 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7786563e-6650-4da9-ac48-97812ac4a6d7")
 		)
@@ -3836,7 +3943,124 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C42")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
+						(dnp yes)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 113.03 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c8f7542-dc4b-45d8-a5b0-b734ae34d72f")
+		(property "Reference" "C41"
+			(at 113.03 72.644 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 113.03 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 113.03 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47 nF ±5% 50V Ceramic Capacitor U2J 0805 (2012 Metric)"
+			(at 113.03 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Sallen-Key HP"
+			(at 113.03 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Murata"
+			(at 113.03 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM21B7U1H473JA01L"
+			(at 113.03 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b9c4a7b-a43b-44bf-8392-f14ec01e442f")
+		)
+		(pin "2"
+			(uuid "91779450-89af-41f5-b242-3c969855bbe5")
+		)
+		(instances
+			(project "headphone_amp"
+				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
+					(reference "C41")
+					(unit 1)
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -4022,6 +4246,28 @@
 				)
 			)
 		)
+		(property "MFG" ""
+			(at 129.54 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 129.54 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "390ef99d-8afc-4365-9024-d9f4bf5280a9")
 		)
@@ -4033,15 +4279,40 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R60")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "120 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) - InvenTree part TBD")
+						)
+						(field
+							(name "IPN")
+							(value "TBD")
+						)
+						(field
+							(name "InvenTree")
+							(value "TBD")
+						)
+						(field
+							(name "MFG")
+							(value "Yageo")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-07120KL")
+						)
+						(field
+							(name "Part URL")
+							(value "TBD")
+						)
+						(field
+							(name "Value")
+							(value "120K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "120K"))
-						(field (name "Description") (value "120 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) - InvenTree part TBD"))
-						(field (name "IPN") (value "TBD"))
-						(field (name "InvenTree") (value "TBD"))
-						(field (name "Part URL") (value "TBD"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -4158,7 +4429,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R67")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -4321,6 +4593,28 @@
 				)
 			)
 		)
+		(property "MFG" "Texas Instruments"
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA1679IPWR"
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "7d53212a-7889-4e29-ae96-8dd4c6546efb")
 		)
@@ -4368,7 +4662,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 5)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -4565,6 +4860,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 210.82 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0722KL"
+			(at 210.82 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5cf060d8-41db-4b5c-8a62-7bd643078014")
 		)
@@ -4576,12 +4893,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R65")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-0716KL")
+						)
+						(field
+							(name "Value")
+							(value "16K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16K"))
-						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -4665,6 +4994,28 @@
 				)
 			)
 		)
+		(property "MFG" "Texas Instruments"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA1679IPWR"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "6b2de84f-9701-4b36-a40e-2e1256ed2bc0")
 		)
@@ -4712,7 +5063,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 4)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -4864,6 +5216,17 @@
 			)
 		)
 		(property "Notes" "VMID local decoupling - DNP, check TLE2426 load-cap stability first"
+			(at 123.19 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "301-0013"
 			(at 123.19 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5043,6 +5406,17 @@
 				)
 			)
 		)
+		(property "IPN" "302-0003"
+			(at 243.84 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5f28694-200d-454a-b7db-6d4b8eeaa510")
 		)
@@ -5054,7 +5428,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R66")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -5237,6 +5612,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 58.42 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0730KL"
+			(at 58.42 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "01ce8f8b-c128-45ea-9db9-32ff72e455e8")
 		)
@@ -5248,7 +5645,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R58")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -5323,6 +5721,28 @@
 			)
 		)
 		(property "Notes" "Bulk decoupling for U10 on V+F. Murata GRM21BZ71E106KE15L (X7R 25V 0805)"
+			(at 76.2 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Murata"
+			(at 76.2 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM21BZ71E106KE15L"
 			(at 76.2 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5501,6 +5921,28 @@
 				)
 			)
 		)
+		(property "MFG" "Murata"
+			(at 217.17 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM1885C1H392JA01D"
+			(at 217.17 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e542f410-74bd-4cb5-8c61-cf4857ba0322")
 		)
@@ -5512,12 +5954,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C46")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "GRM1885C1H472JA01D")
+						)
+						(field
+							(name "Value")
+							(value "4.7nF")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "4.7nF"))
-						(field (name "Description") (value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -5599,6 +6053,28 @@
 				)
 			)
 		)
+		(property "MFG" "Texas Instruments"
+			(at 91.44 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA1679IPWR"
+			(at 91.44 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68a41219-e301-40ed-af8e-89f697803d7c")
 		)
@@ -5646,7 +6122,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "U10")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -5728,6 +6205,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 200.66 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0722KL"
+			(at 200.66 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a25908da-d965-4b12-ac8a-b2ef23cd2ad2")
 		)
@@ -5739,12 +6238,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "R64")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "RC0402FR-0716KL")
+						)
+						(field
+							(name "Value")
+							(value "16K")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "16K"))
-						(field (name "Description") (value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -5828,6 +6339,28 @@
 				)
 			)
 		)
+		(property "MFG" "Kemet"
+			(at 68.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "C0603C153J3GACTU"
+			(at 68.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "90ca3074-d964-47ea-8ce7-93245f123791")
 		)
@@ -5839,12 +6372,28 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C38")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "6.8 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
+						)
+						(field
+							(name "MFG")
+							(value "Murata")
+						)
+						(field
+							(name "PN")
+							(value "GRM1885C1H682JA01D")
+						)
+						(field
+							(name "Value")
+							(value "6.8nF")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "6.8nF"))
-						(field (name "Description") (value "6.8 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
@@ -5928,6 +6477,28 @@
 				)
 			)
 		)
+		(property "PN" "GRM1885C1H102JA01D"
+			(at 172.72 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Murata"
+			(at 172.72 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec2ed63f-f067-484b-810f-8b8ee3d886d3")
 		)
@@ -5939,7 +6510,8 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C43")
 					(unit 1)
-					(variant (name "No Condor")
+					(variant
+						(name "No Condor")
 						(dnp yes)
 					)
 				)
@@ -6021,6 +6593,28 @@
 				)
 			)
 		)
+		(property "MFG" "Murata"
+			(at 173.99 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM1885C1H392JA01D"
+			(at 173.99 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b44c897b-b9a2-4bcf-8025-5dd9ca362a46")
 		)
@@ -6032,12 +6626,24 @@
 				(path "/62ffec33-ae93-49a8-bfe6-566578dd8e82/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5"
 					(reference "C44")
 					(unit 1)
-					(variant (name "No Condor")
-						(dnp yes)
+					(variant
+						(name "Marshall Condor")
+						(field
+							(name "Description")
+							(value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
+						)
+						(field
+							(name "PN")
+							(value "GRM1885C1H472JA01D")
+						)
+						(field
+							(name "Value")
+							(value "4.7nF")
+						)
 					)
-					(variant (name "Marshall Condor")
-						(field (name "Value") (value "4.7nF"))
-						(field (name "Description") (value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"))
+					(variant
+						(name "No Condor")
+						(dnp yes)
 					)
 				)
 			)
