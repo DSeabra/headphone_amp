@@ -4335,7 +4335,18 @@
 				)
 			)
 		)
-		(property "Description" "VREF filter. 10 nF ±5% 50V Ceramic Capacitor NP0 0402 (1005 Metric)"
+		(property "Description" "USB shield RC option (DNP). 10 nF ±5% 50V Ceramic Capacitor NP0 0402 (1005 Metric)"
+			(at 68.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "301-0008"
 			(at 68.58 130.81 0)
 			(hide yes)
 			(show_name no)

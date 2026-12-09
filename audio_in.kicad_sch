@@ -2057,7 +2057,7 @@
 		)
 		(uuid "3a328edc-c8b6-4c73-b14e-f0be50a6cd36")
 	)
-	(text "Volume pot\nPN: PDB181-GTR01-103A2\nTODO -- BOM: Pick -103A2 or -504A2, based on availability."
+	(text "Volume pot\nPN: PDB181-GTR01-103A2\nTODO -- BOM: Pick -103A2 or -504A2, prefer -103A2 (noise)"
 		(exclude_from_sim no)
 		(at 242.062 127.254 0)
 		(effects

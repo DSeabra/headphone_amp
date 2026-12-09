@@ -4240,6 +4240,28 @@
 				)
 			)
 		)
+		(property "MFG" "Yageo"
+			(at 179.07 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0402FR-0730KL"
+			(at 179.07 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28d6b8fd-54f4-4929-a3ac-d4e1ed5909ae")
 		)

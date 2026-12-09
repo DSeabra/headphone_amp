@@ -3018,7 +3018,7 @@
 				)
 			)
 		)
-		(property "PN" " RC0402FR-0718KL"
+		(property "PN" "RC0402FR-0718KL"
 			(at 130.81 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -4236,28 +4236,6 @@
 			)
 		)
 		(property "Part URL" "http://10.0.0.33/web/part/23/"
-			(at 129.54 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" ""
-			(at 129.54 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
 			(at 129.54 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5603,28 +5581,6 @@
 		)
 		(property "Part URL" "http://10.0.0.33/web/part/23/"
 			(at 58.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "Yageo"
-			(at 58.42 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "RC0402FR-0730KL"
-			(at 58.42 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
