@@ -5153,7 +5153,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f66708c3-9d5c-49f9-9f2b-3fb52904a7e9")
