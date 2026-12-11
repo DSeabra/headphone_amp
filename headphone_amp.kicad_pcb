@@ -6295,7 +6295,7 @@
 				)
 			)
 		)
-		(property "Description" "51 pF ±5% 50V Ceramic Capacitor COG, NP0 0402 (1005 Metric)"
+		(property "Description" "51 pF ±5% 50V Ceramic Capacitor C0G, NP0 0402 (1005 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8336,14 +8336,14 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "F.Cu")
 		(uuid "4901dde8-55b8-4793-b649-233db3166825")
 		(at 83.775 84.15)
 		(descr "Keystone SMT Micro Mini Test Point 5015, http://www.keyelco.com/product-pdf.cfm?p=1353")
 		(tags "Test Point")
 		(property "Reference" "TP20"
-			(at 3.575 -0.575 0)
+			(at 0 -2.25 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3a0c114f-13ff-43b4-ada5-1209e9fd2740")
@@ -8379,7 +8379,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8392,12 +8392,12 @@
 				)
 			)
 		)
-		(property "PN" "5015"
+		(property "IPN" "310-0014"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3839b7fe-2b1b-4398-a434-ae4982fe934c")
+			(uuid "21ee274b-3e18-4243-b78d-adea36691d3d")
 			(effects
 				(font
 					(size 1 1)
@@ -8405,12 +8405,12 @@
 				)
 			)
 		)
-		(property "MFG" "Keystone"
+		(property "InvenTree" "119"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f983128e-f5e9-487c-a908-d2b578c4c86d")
+			(uuid "294ad042-1112-4b1c-87fe-7c31041d978f")
 			(effects
 				(font
 					(size 1 1)
@@ -8418,7 +8418,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e48168ad-1be3-4594-8569-b820249edd47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/0c1e35e6-249d-4058-87f1-424f48984d16")
 		(sheetname "/Audio Input/")
 		(sheetfile "audio_in.kicad_sch")
@@ -8515,7 +8528,14 @@
 			(uuid "d99bf36d-aa3e-498d-93a3-a81a91c59fe2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8523,7 +8543,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -8570,7 +8590,7 @@
 				)
 			)
 		)
-		(property "Description" "USB shield RC option (DNP). 10 nF ±5% 50V Ceramic Capacitor NP0 0402 (1005 Metric)"
+		(property "Description" "10000 pF ±5% 50V Ceramic Capacitor C0G, NP0 0402 (1005 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8609,7 +8629,46 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "InvenTree" "43"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3feae4a4-84ff-43ad-9178-d9684d22683e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/43/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e29b0972-074c-4950-aaee-e650ceca2abc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Notes" "USB shield RC option (DNP)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b37c1671-c633-48c0-b95c-c6abf17e1ed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0402_1005Metric")
 		(path "/14462d11-f69f-4768-a94b-e7cc4b589cf9/fbdb512d-3868-4f04-a538-b3a5933a71ef")
 		(sheetname "/Power Input/")
 		(sheetfile "power_input.kicad_sch")
@@ -10187,7 +10246,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "F.Cu")
 		(uuid "53825e16-e9af-4c4a-bf7f-67b42a2781cd")
 		(at 58.05 71.25)
@@ -10230,7 +10289,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10243,12 +10302,12 @@
 				)
 			)
 		)
-		(property "PN" "5015"
+		(property "IPN" "310-0014"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "52e7cf6f-ae0b-4376-964f-6b233dfeb08a")
+			(uuid "a80450f5-2bff-47d9-9fba-fa98507e77f8")
 			(effects
 				(font
 					(size 1 1)
@@ -10256,12 +10315,12 @@
 				)
 			)
 		)
-		(property "MFG" "Keystone"
+		(property "InvenTree" "119"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8abce2b3-b6b1-4a70-beb9-02ab00d3c43f")
+			(uuid "cda8aa7b-163d-4bbd-a02f-bc53632948c2")
 			(effects
 				(font
 					(size 1 1)
@@ -10269,7 +10328,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "531d41ce-29d8-4dbb-b30d-932e34624607")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/1b75c92e-5526-4022-9f84-403e76dcd775/5f843c33-2d8d-47b3-bdd3-89b8aa561c5c")
 		(sheetname "/Mechanical/")
 		(sheetfile "mechanical.kicad_sch")
@@ -10366,7 +10438,14 @@
 			(uuid "78777178-bfe1-4c2c-85ce-5e3ae6ca6025")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10374,7 +10453,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -20267,14 +20346,14 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "F.Cu")
 		(uuid "8eab716c-e25e-4f45-aca2-043580697f5a")
 		(at 84.925 43.075)
 		(descr "Keystone SMT Micro Mini Test Point 5015, http://www.keyelco.com/product-pdf.cfm?p=1353")
 		(tags "Test Point")
 		(property "Reference" "TP19"
-			(at 3.75 0.075 0)
+			(at 0 -2.25 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "fed61601-9789-493d-bac3-f0f4f396a8ca")
@@ -20310,7 +20389,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20323,12 +20402,12 @@
 				)
 			)
 		)
-		(property "PN" "5015"
+		(property "IPN" "310-0014"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "520df4ba-9e19-4008-9ddb-8892a7fe01aa")
+			(uuid "5ed29b37-4e18-4e83-b8ec-362bb9dce200")
 			(effects
 				(font
 					(size 1 1)
@@ -20336,12 +20415,12 @@
 				)
 			)
 		)
-		(property "MFG" "Keystone"
+		(property "InvenTree" "119"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01c2b4cc-e994-4b1e-a834-52e723b42174")
+			(uuid "5c476c18-765e-4596-9082-f75344e0b8fe")
 			(effects
 				(font
 					(size 1 1)
@@ -20349,7 +20428,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fed167d-e706-48cf-92e3-17ca0f4adc0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/1b75c92e-5526-4022-9f84-403e76dcd775/957696bf-0ac6-441d-8e9a-52efaf12970d")
 		(sheetname "/Mechanical/")
 		(sheetfile "mechanical.kicad_sch")
@@ -20446,7 +20538,14 @@
 			(uuid "68640837-5aee-4339-a170-79f5940a3c0a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20454,7 +20553,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -25602,7 +25701,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "F.Cu")
 		(uuid "b423c747-2d7b-4a6c-abd9-34224ee72f60")
 		(at 96.7 56.625 90)
@@ -25645,7 +25744,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25658,12 +25757,12 @@
 				)
 			)
 		)
-		(property "PN" "5015"
+		(property "IPN" "310-0014"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dfe2a856-b450-4f80-8b89-0ad51b6e450d")
+			(uuid "e0e6fd66-d904-4829-8a38-786bf11aad62")
 			(effects
 				(font
 					(size 1 1)
@@ -25671,12 +25770,12 @@
 				)
 			)
 		)
-		(property "MFG" "Keystone"
+		(property "InvenTree" "119"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c46b6480-39b3-4ca4-80aa-fb3fbce5fe24")
+			(uuid "28c5a78b-1794-4428-92b1-f322f8c4a012")
 			(effects
 				(font
 					(size 1 1)
@@ -25684,7 +25783,20 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d2b715a-5f59-452b-80f3-45b1d076c4aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/1b75c92e-5526-4022-9f84-403e76dcd775/d45822a8-a225-463c-afa8-62c27f421dbb")
 		(sheetname "/Mechanical/")
 		(sheetfile "mechanical.kicad_sch")
@@ -25781,7 +25893,14 @@
 			(uuid "fe4c5dee-2dd0-440b-9528-f76cd85c302e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25789,7 +25908,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -26220,7 +26339,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "cap_polymer:WCAP-PSLP_6.3X5.8_DXL_")
+		(property ki_fp_filters "polymers:WCAP-PSLP_6.3X5.8_DXL_")
 		(path "/8fba3b35-d615-47af-8081-02211a3ffbd2/3c8c2d43-9a92-4f69-a138-6f96a60fcc96")
 		(sheetname "/Audio Output/")
 		(sheetfile "buffer.kicad_sch")
@@ -27681,7 +27800,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "cap_polymer:WCAP-PSLP_6.3X5.8_DXL_")
+		(property ki_fp_filters "polymers:WCAP-PSLP_6.3X5.8_DXL_")
 		(path "/8fba3b35-d615-47af-8081-02211a3ffbd2/92638a31-a82c-4482-8f01-fe242a98b869")
 		(sheetname "/Audio Output/")
 		(sheetfile "buffer.kicad_sch")
@@ -28512,7 +28631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28525,7 +28644,7 @@
 				)
 			)
 		)
-		(property "Description" "Single Schmitt-trigger inverter, SOT-23-5. TI SN74LVC1G14DBVR (alt: Nexperia 74LVC1G14GV,125)"
+		(property "Description" "Single Schmitt-trigger inverter, 1.65-5.5 V, SOT-23-5"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28577,7 +28696,59 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT*23*")
+		(property "IPN" "307-0013"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce98e0f2-9bad-4113-8a73-9e2dbbe3b652")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "118"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf006ea4-0ac8-47a1-9a9d-36e2575e5471")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/118/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cde21336-39ee-4393-a4bd-00d1a643862a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Notes" "Single Schmitt-trigger inverter, SOT-23-5. TI SN74LVC1G14DBVR (alt: Nexperia 74LVC1G14GV,125)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01b3c88b-0f73-4d12-a788-1144175a6329")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-23-5")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/35eb6f5a-68e5-4d09-8510-acd8039c13ea")
 		(sheetname "/Watchdog/")
 		(sheetfile "watchdog.kicad_sch")
@@ -29273,7 +29444,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "7bfd2503-ebeb-4569-b936-fee00ae2c6bc")
 		)
@@ -29284,7 +29455,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "3228a6e6-39b2-4348-a5e0-b40ff9b208c6")
 		)
@@ -29295,7 +29466,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "8b821551-1f05-4479-8534-e007b7569a88")
 		)
@@ -29304,7 +29475,7 @@
 			(size 1.2 2.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "3cb87de0-8771-4de6-a914-cc5515be7ffb")
 		)
@@ -29315,7 +29486,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "f1d034ba-5f07-4900-935e-584335395166")
 		)
@@ -29326,7 +29497,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "EP_9")
+			(pinfunction "G_9")
 			(pintype "power_in")
 			(uuid "d1d76eba-b8a8-4f9e-89c0-5e303f6c5caa")
 		)
@@ -36795,14 +36966,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "B.Cu")
 		(uuid "0bbf7888-baf2-45b2-84c5-797cebc950eb")
 		(at 65.625 64.075 180)
 		(descr "Keystone SMT Micro Mini Test Point 5015, http://www.keyelco.com/product-pdf.cfm?p=1353")
 		(tags "Test Point")
 		(property "Reference" "TP17"
-			(at 0.025 1.8 0)
+			(at 0 2.25 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "659ec3e3-eb15-4466-be85-1d28256819f2")
@@ -36841,7 +37012,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36855,12 +37026,12 @@
 				(justify mirror)
 			)
 		)
-		(property "PN" "5015"
-			(at 0 0 0)
+		(property "IPN" "310-0014"
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f3d0be17-81e9-46ce-aa99-52ef0e60d375")
+			(uuid "bd099a3e-d121-44a8-a14f-2bb27a49d881")
 			(effects
 				(font
 					(size 1 1)
@@ -36869,12 +37040,12 @@
 				(justify mirror)
 			)
 		)
-		(property "MFG" "Keystone"
-			(at 0 0 0)
+		(property "InvenTree" "119"
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "26ccf6ab-452e-408f-ad22-04e4b63ec9b6")
+			(uuid "0402cbd7-3cf9-485e-98f4-c4e5340cdfda")
 			(effects
 				(font
 					(size 1 1)
@@ -36883,7 +37054,21 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8cc28bd6-ce57-4041-a473-1549edfbc3c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/2f1c2dbb-2c1e-4f73-9ab7-ca920bf7f662")
 		(sheetname "/Audio Input/")
 		(sheetfile "audio_in.kicad_sch")
@@ -36981,7 +37166,14 @@
 			(uuid "05c33c3a-4fd9-4231-9281-9b7ebae6b721")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36989,7 +37181,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -37458,15 +37650,15 @@
 			(name "Marshall Condor")
 			(field
 				(name "Description")
-				(value "120 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric) - InvenTree part TBD")
+				(value "120 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
 				(name "IPN")
-				(value "TBD")
+				(value "302-0045")
 			)
 			(field
 				(name "InvenTree")
-				(value "TBD")
+				(value "114")
 			)
 			(field
 				(name "MFG")
@@ -37478,7 +37670,7 @@
 			)
 			(field
 				(name "Part URL")
-				(value "TBD")
+				(value "http://10.0.0.33/web/part/114/")
 			)
 			(field
 				(name "Value")
@@ -38194,7 +38386,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Lab tune link in series with R68 (0R = set A)"
+		(property "Description" "0 Ohms Jumper 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38236,7 +38428,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "InvenTree" "57"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f20f7ac9-9e7f-45ba-b11b-08cea91aae4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/57/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d3e60fe4-197b-432c-8521-54c661953213")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "Lab tune link in series with R68 (0R = set A)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ae788178-11b8-45e1-83fc-341cb3d4465f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/794caff2-664e-416b-87b4-d965e09f684a")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -38380,7 +38614,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "3.9 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
+		(property "Description" "3900 pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38450,6 +38684,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0011"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a951bda5-7d00-4fa3-b985-3f53514dbb5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "30"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d584cd53-1384-48c3-b560-0fafa842490b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/30/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7c6aec8b-b72e-4768-ad06-8845d17af7b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/f9a24c8e-5923-4777-a93d-b7fca00bc118")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -38541,8 +38818,20 @@
 				(value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "301-0032")
+			)
+			(field
+				(name "InvenTree")
+				(value "104")
+			)
+			(field
 				(name "PN")
 				(value "GRM1885C1H472JA01D")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/104/")
 			)
 			(field
 				(name "Value")
@@ -38612,7 +38901,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "VREF divider bottom (set A: 30K). Lower value = lower threshold"
+		(property "Description" "30 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38668,7 +38957,63 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0041"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0eab99ee-3b94-49d2-bc58-ed274ee73327")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "110"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "82a7de74-db17-481c-809c-6174ea045143")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/110/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f433a158-a8f3-4609-8d4e-60b6209242ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "VREF divider bottom (set A: 30K). Lower value = lower threshold"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a38d5020-9919-4322-954b-9b0990bb5c26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/7bee2e9f-d60e-4d3c-b8ea-f7d4126d93be")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -39026,7 +39371,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional IN+ filter (DNP). 1nF with R30||R31 = 235K gives tau ~0.24 ms"
+		(property "Description" "1 nF ±5% 50V Ceramic Capacitor C0G 0402 (1005 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39082,7 +39427,63 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "IPN" "301-0035"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7eb9b973-3f24-4a16-acd7-8c484d9142d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "116"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac30a551-46e9-4c96-808b-69456be7fbd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/116/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b3b6c8a8-bb5c-4e93-b609-068d7fd32c93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "Optional IN+ filter (DNP). 1nF with R30||R31 = 235K gives tau ~0.24 ms"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "244b261f-bca4-405d-8c97-d4d8a30b239b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/9e60eeb6-28cc-4b84-ac79-e5cde4f143c9")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -39226,7 +39627,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "VREF divider top (set A: 220K)"
+		(property "Description" "220 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39268,7 +39669,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "InvenTree" "55"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e524a28-8bef-44a7-b1d9-82d1f27e6580")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/55/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d2a881fe-21e5-4514-8b09-30c13d0865a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "VREF divider top (set A: 220K)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ed2421b1-4640-4d2f-9774-32136dbd7809")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/3923da89-94d7-4388-a559-81e56f80a0dd")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -39482,6 +39925,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0021"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0f9e4d20-65b7-4acd-a400-ed39c9a20d7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "79"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e26660cb-4f77-415c-b0a9-6f14cfff4db5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/79/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "028e73ca-7afb-4edb-8371-a0c0c100e536")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/80dae362-bd61-47b0-85af-3e9db9faf28c")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -39699,7 +40185,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0040"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1812d562-eee7-42a9-91ae-2b00e3cdb083")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "109"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f9066b8b-77bb-4a1f-84e6-fa049c4513de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/109/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4575effc-2089-4ebf-98e1-827e6fc5723d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/ede45a0a-d81a-480d-8c31-8bda25b27e2b")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -39791,8 +40319,20 @@
 				(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "302-0046")
+			)
+			(field
+				(name "InvenTree")
+				(value "115")
+			)
+			(field
 				(name "PN")
 				(value "RC0402FR-0716KL")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/115/")
 			)
 			(field
 				(name "Value")
@@ -40360,7 +40900,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0040"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "09de0fe8-ad16-4deb-af02-5f883479d7b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "109"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b2a4ffbd-f7cd-48ec-a918-fcc2b58a4d91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/109/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5df5042a-ae7f-4830-869a-ab5382969ae1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/c1df4f29-8c7a-4555-ad73-0f85aa638b1e")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -40452,8 +41034,20 @@
 				(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "302-0046")
+			)
+			(field
+				(name "InvenTree")
+				(value "115")
+			)
+			(field
 				(name "PN")
 				(value "RC0402FR-0716KL")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/115/")
 			)
 			(field
 				(name "Value")
@@ -40579,6 +41173,35 @@
 				(justify mirror)
 			)
 		)
+		(property "InvenTree" "47"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6dbe6e30-e92e-42ea-8b73-8217478e88fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/47/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "be497131-786d-4241-bb7a-f0c5caf1bfb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/c8fe7f48-4301-4c3a-a21d-11943d6cc0de")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -40708,7 +41331,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv7011.pdf"
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP6561-1R-1U-2-4-1.8V-Low-Power-Push-Pull-Output-Comparator-DS20002139E.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40722,7 +41345,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Comparator, push-pull (TLV7011). Open-drain TLV7021 is NOT supported on this board (no pull-up footprint)"
+		(property "Description" "Comparator, single, push-pull, 1.6-5.5 V, 5 uA, SOT-23-5"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40778,6 +41401,63 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "307-0010"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8b3d137a-fbc9-4700-8b88-0801ffef152f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "68"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c1dbbf8-b8e8-43b9-8dfe-289ea9741e05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/68/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5587762f-26d1-47f9-999e-f652ea005095")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "Comparator, push-pull (TLV7011). Open-drain TLV7021 is NOT supported on this board (no pull-up footprint)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "131d3a6a-a996-4184-83ed-0b84033dc798")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Package_TO_SOT_SMD:SOT-23-5")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/0c689841-e652-4b4c-b620-8b951581adc4")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -41164,7 +41844,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "3.9 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)"
+		(property "Description" "3900 pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -41234,6 +41914,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0011"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "143e6315-1013-4632-b72c-f14774ecbbd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "30"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "54b70560-796a-4391-9a81-82cd0e6cd503")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/30/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a2a54647-bc1e-48a2-a0cd-a7c58069ce8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/dfb20a8a-857a-4a0c-af98-76e74ab959b9")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -41325,8 +42048,20 @@
 				(value "4.7 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "301-0032")
+			)
+			(field
+				(name "InvenTree")
+				(value "104")
+			)
+			(field
 				(name "PN")
 				(value "GRM1885C1H472JA01D")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/104/")
 			)
 			(field
 				(name "Value")
@@ -41466,7 +42201,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0040"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "03160417-0284-455d-a0fa-50b82f00f526")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "109"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3546d8b-d53d-4f21-bb4e-87e5c86c6316")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/109/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5a680856-63e0-4863-b492-1efda771d8fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/02425d03-f939-4393-ab76-3e06dae21c7d")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -41558,8 +42335,20 @@
 				(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "302-0046")
+			)
+			(field
+				(name "InvenTree")
+				(value "115")
+			)
+			(field
 				(name "PN")
 				(value "RC0402FR-0716KL")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/115/")
 			)
 			(field
 				(name "Value")
@@ -41629,7 +42418,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "VREF filter. 10 nF ±5% 50V Ceramic Capacitor NP0 0402 (1005 Metric)"
+		(property "Description" "10000 pF ±5% 50V Ceramic Capacitor C0G, NP0 0402 (1005 Metric)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -41671,7 +42460,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "InvenTree" "43"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7d4f8ef7-2fe9-447e-8e94-f70e61da703f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/43/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b1cb8c2f-a7bd-44ab-a43a-305a20949915")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "VREF filter"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c244a9cd-a45e-42c4-968e-295b1027492e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/e5f2fd81-f663-4c78-8afc-3074619bfb5b")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -42017,6 +42848,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cc7d81a3-fd25-46b9-b8cb-de7c8a7c4d83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "507ed728-5cb7-48f0-ab96-cdacc79acfa0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/86/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1b7be3d6-0200-4f7a-86ff-b3c2057e8e0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/943a9296-cd4f-4f10-b3ac-23816a689e02")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -42396,7 +43270,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Hysteresis, OUT to IN+ (set A: 4.7M)"
+		(property "Description" "4.7 MOhms ±5% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42452,7 +43326,63 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0043"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5bffed4f-f68e-4b40-afaa-b51fa36b0e94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "112"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd21271f-8eb3-4da1-bb75-4bdf243408d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/112/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6f116922-5b99-48ac-a233-230fa005965e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" "Hysteresis, OUT to IN+ (set A: 4.7M)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5c91bc06-bd33-4cf3-a7e7-d8327291643a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/9e81eff7-fa8a-4d9c-b865-cbf1c6348e7c/76d89cd5-2faa-49ff-a681-192463c96065/91c06f14-4c34-4a5c-9896-ce591e8d5cea")
 		(sheetname "/Watchdog/WD Audio Detect/")
 		(sheetfile "wd_audio_det.kicad_sch")
@@ -42550,14 +43480,14 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+	(footprint "connectors:TestPoint_Keystone_5015_Micro_Mini"
 		(layer "B.Cu")
 		(uuid "84d85c3e-d2d5-442f-b0b4-7158c747d0fa")
 		(at 86.425 79.675 180)
 		(descr "Keystone SMT Micro Mini Test Point 5015, http://www.keyelco.com/product-pdf.cfm?p=1353")
 		(tags "Test Point")
 		(property "Reference" "TP22"
-			(at 0.041728 1.762076 0)
+			(at 0 2.25 0)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "70554dfd-c213-466a-af22-4ee561702057")
@@ -42596,7 +43526,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, Micro-Mini, SMD, phosphor bronze, tin plated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42610,12 +43540,12 @@
 				(justify mirror)
 			)
 		)
-		(property "PN" "5015"
-			(at 0 0 0)
+		(property "IPN" "310-0014"
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1e8ed395-5c89-467c-9ecc-7c175657965d")
+			(uuid "e819f33b-9277-48ca-9463-62139f6cd69a")
 			(effects
 				(font
 					(size 1 1)
@@ -42624,12 +43554,12 @@
 				(justify mirror)
 			)
 		)
-		(property "MFG" "Keystone"
-			(at 0 0 0)
+		(property "InvenTree" "119"
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d346a687-4e2a-4809-917c-d8dae525eeb9")
+			(uuid "2ce84c92-5d3d-4cd5-8fbc-b7478f059ae8")
 			(effects
 				(font
 					(size 1 1)
@@ -42638,7 +43568,21 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property "Part URL" "http://10.0.0.33/web/part/119/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b34f14b3-37df-4da4-bbe2-326640cc50ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "connectors:TestPoint_Keystone_5015_Micro_Mini")
 		(path "/1b75c92e-5526-4022-9f84-403e76dcd775/b5a78af4-b925-422b-bcc2-ee94cf01b20b")
 		(sheetname "/Mechanical/")
 		(sheetfile "mechanical.kicad_sch")
@@ -42736,7 +43680,14 @@
 			(uuid "8e157f53-81be-415f-8112-19e33320d476")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(embedded_files
+			(file
+				(name "5015.STEP")
+				(type model)
+				(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+			)
+		)
+		(model "kicad-embed://5015.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42744,7 +43695,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -42940,7 +43891,7 @@
 				(justify mirror)
 			)
 		)
-		(property "InvenTree" "1"
+		(property "InvenTree" "111"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42954,7 +43905,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Part URL" "http://10.0.0.33/web/part/1/"
+		(property "Part URL" "http://10.0.0.33/web/part/111/"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43010,7 +43961,21 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0042"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b0dd6aa-cd1e-4b10-bff9-916ff0b62c6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/8fba3b35-d615-47af-8081-02211a3ffbd2/3ff1cb37-87b6-40cd-8b77-49ceb46019f8")
 		(sheetname "/Audio Output/")
 		(sheetfile "buffer.kicad_sch")
@@ -43224,7 +44189,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0039"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "58980529-48f0-445c-bc55-bb425ec68c41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "108"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f7a9d07d-414c-4e12-a63d-938d163e7f90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/108/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5d90dee8-a609-45af-a135-c18f1c5eda33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/17f8fc4c-ae17-4783-aee1-7d3a70528645")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -43316,8 +44323,20 @@
 				(value "12 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "302-0044")
+			)
+			(field
+				(name "InvenTree")
+				(value "113")
+			)
+			(field
 				(name "PN")
 				(value "RC0402FR-0712KL")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/113/")
 			)
 			(field
 				(name "Value")
@@ -43457,6 +44476,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9721d756-2318-462e-9c0b-fb437a95270d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "85"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "137cdcce-33dc-434e-a8cc-5072bd6e5b51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/85/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1077992e-2d1d-4354-8880-eca8a9a9eece")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/f37f3003-bb87-4941-97aa-8323e71e70d0")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -43548,12 +44610,24 @@
 				(value "6.8 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "301-0029")
+			)
+			(field
+				(name "InvenTree")
+				(value "96")
+			)
+			(field
 				(name "MFG")
 				(value "Murata")
 			)
 			(field
 				(name "PN")
 				(value "GRM1885C1H682JA01D")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/96/")
 			)
 			(field
 				(name "Value")
@@ -43693,6 +44767,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0021"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7c068a20-d3ff-4435-9faa-9f90a15df1f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "79"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "953cc3f0-9441-4b4d-9735-c02d9688af9a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/79/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "34d25289-e843-422b-8917-89ffde23e322")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/f4f5d1c0-adf0-4611-9670-b89e8f070bb2")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -43910,7 +45027,49 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "IPN" "302-0040"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ddbcb5ab-8920-4139-b244-12fdd12901cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "109"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52dae74e-d729-4766-af8a-0444a621604e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/109/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4eab324e-b381-4fe5-a158-df1fbb8d8603")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/550fa93c-7ea6-41db-ab73-833ead169e14")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -44002,8 +45161,20 @@
 				(value "16 kOhms ±1% 0.063W, 1/16W Chip Resistor 0402 (1005 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "302-0046")
+			)
+			(field
+				(name "InvenTree")
+				(value "115")
+			)
+			(field
 				(name "PN")
 				(value "RC0402FR-0716KL")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/115/")
 			)
 			(field
 				(name "Value")
@@ -45205,7 +46376,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45219,7 +46390,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Audio op-amp, quad, low noise, rail-to-rail output, 4.5-36 V, TSSOP-14"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45289,6 +46460,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "307-0012"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2ea65511-0a8e-44a3-830c-7ef0bdd23549")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "89"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "009880c6-cf3e-45ed-9e9b-5efdcd476fc7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/89/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "80db27c9-405a-45b4-b102-6821fd98ffda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/ba016e6d-2da4-4ae1-a26e-ddf8660b2c26")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -45906,7 +47120,35 @@
 				(justify mirror)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "InvenTree" "10"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc844723-3505-4a6a-ac3d-bbb43a2b713e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/10/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6ba6b6a6-707a-4faa-aed5-26031be2f5f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0402_1005Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/cd9d1f8c-cf21-4de8-b0bd-5a10c4ffabc5")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -46082,7 +47324,7 @@
 				(justify mirror)
 			)
 		)
-		(property "InvenTree" "30"
+		(property "InvenTree" "79"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46096,7 +47338,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Part URL" "http://10.0.0.33/web/part/30/"
+		(property "Part URL" "http://10.0.0.33/web/part/79/"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46110,7 +47352,7 @@
 				(justify mirror)
 			)
 		)
-		(property "IPN" "301-0011"
+		(property "IPN" "301-0021"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46166,6 +47408,7 @@
 				(justify mirror)
 			)
 		)
+		(property ki_fp_filters "Capacitor_SMD:C_0603_1608Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/7ce87dbf-6969-47ea-8be7-cbd196f56806")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -46257,12 +47500,24 @@
 				(value "2.2 nF ±5% 50V Ceramic Capacitor C0G 0603 (1608 Metric)")
 			)
 			(field
+				(name "IPN")
+				(value "301-0028")
+			)
+			(field
+				(name "InvenTree")
+				(value "95")
+			)
+			(field
 				(name "MFG")
 				(value "Kemet")
 			)
 			(field
 				(name "PN")
 				(value "C0603C222J5GACTU")
+			)
+			(field
+				(name "Part URL")
+				(value "http://10.0.0.33/web/part/95/")
 			)
 			(field
 				(name "Value")
@@ -46402,6 +47657,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0036"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "83b81f0f-ad83-4b20-9eb4-68008de10add")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "117"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4961684f-c7f4-4f89-92cf-312db2f178a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/117/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf0a2007-c778-445e-abf6-6a26242ee56a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/d68b8d9a-8caf-4315-8988-a80534eb73ec")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -46983,6 +48281,49 @@
 				(justify mirror)
 			)
 		)
+		(property "IPN" "301-0023"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "755ebcf7-e73e-46f0-ad4a-090bafdd3c89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "InvenTree" "86"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6e8e151a-a646-4a73-a816-d5f426cf3f7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part URL" "http://10.0.0.33/web/part/86/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e165543f-699a-46df-8e5c-e047c958dc7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric")
 		(path "/fdaed4ad-6382-4025-bc3e-39eb3bc4a0fb/3d40a6da-dfe6-401d-a834-1ed9017fded5/9c8f7542-dc4b-45d8-a5b0-b734ae34d72f")
 		(sheetname "/Audio Input/Condor Cab Sim/")
 		(sheetfile "condor.kicad_sch")
@@ -67261,6 +68602,133 @@
 	)
 	(embedded_fonts no)
 	(embedded_files
+		(file
+			(name "5015.STEP")
+			(type model)
+			(data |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
+				ug==|
+			)
+			(checksum "825D214F70EEBB10D903FF1C2B3D3C80")
+		)
 		(file
 			(name "DHVQFN14_SOT762-1_NEX.step")
 			(type model)

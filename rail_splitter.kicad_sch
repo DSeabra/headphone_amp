@@ -11,7 +11,7 @@
 		(comment 1 "${PCBA_IPN}")
 	)
 	(lib_symbols
-		(symbol "inventree_kicad:C_1U_X7R_25V_0603"
+		(symbol "#inventree_kicad:C_1U_X7R_25V_0603"
 			(pin_numbers
 				(hide yes)
 			)
@@ -78,6 +78,17 @@
 					)
 				)
 			)
+			(property "IPN" "301-0013"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "InvenTree" "47"
 				(at 0 0 0)
 				(show_name no)
@@ -100,7 +111,7 @@
 					)
 				)
 			)
-			(property "IPN" "301-0013"
+			(property "ki_keywords" "1uF, 25V, X7R, 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -188,7 +199,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "inventree_kicad:C_2U2_X7R_25V_0603"
+		(symbol "#inventree_kicad:C_2U2_X7R_25V_0603"
 			(pin_numbers
 				(hide yes)
 			)
@@ -255,6 +266,17 @@
 					)
 				)
 			)
+			(property "IPN" "301-0014"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "InvenTree" "48"
 				(at 0 0 0)
 				(show_name no)
@@ -277,7 +299,7 @@
 					)
 				)
 			)
-			(property "IPN" "301-0014"
+			(property "ki_keywords" "2.2uF, 25V, X7R, 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -365,7 +387,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "inventree_kicad:TLE2426QDRG4Q1"
+		(symbol "#inventree_kicad:TLE2426QDRG4Q1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -428,6 +450,17 @@
 					)
 				)
 			)
+			(property "IPN" "307-0005"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "InvenTree" "62"
 				(at 0 0 0)
 				(show_name no)
@@ -450,7 +483,7 @@
 					)
 				)
 			)
-			(property "IPN" "307-0005"
+			(property "ki_keywords" "rail splitter, virtual ground, VMID, TLE2426"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -882,7 +915,7 @@
 		(uuid "41b6d87c-759c-47e4-8fe2-6b37a631393a")
 	)
 	(symbol
-		(lib_id "inventree_kicad:TLE2426QDRG4Q1")
+		(lib_id "#inventree_kicad:TLE2426QDRG4Q1")
 		(at 149.86 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -1246,7 +1279,7 @@
 		)
 	)
 	(symbol
-		(lib_id "inventree_kicad:C_2U2_X7R_25V_0603")
+		(lib_id "#inventree_kicad:C_2U2_X7R_25V_0603")
 		(at 170.18 99.06 180)
 		(unit 1)
 		(body_style 1)
@@ -1361,7 +1394,7 @@
 		)
 	)
 	(symbol
-		(lib_id "inventree_kicad:C_1U_X7R_25V_0603")
+		(lib_id "#inventree_kicad:C_1U_X7R_25V_0603")
 		(at 128.27 101.6 180)
 		(unit 1)
 		(body_style 1)

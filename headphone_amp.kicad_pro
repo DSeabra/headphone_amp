@@ -331,11 +331,23 @@
   "erc": {
     "erc_exclusions": [
       [
+        "pin_to_pin|1460500|914400|0af00e57-8c76-4e81-9fed-a73d2d0cf02d|24aa5c54-1b52-4f2c-b231-2aab551fd4b1|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4",
+        ""
+      ],
+      [
         "pin_to_pin|1460500|914400|50bf28fc-c1aa-46cf-9c8b-6ab91d1cd735|cb601b51-8b84-4dd1-b410-8bbe414e7ea2|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4",
         ""
       ],
       [
+        "pin_to_pin|1460500|939800|24aa5c54-1b52-4f2c-b231-2aab551fd4b1|0267609d-e967-49c4-aa4b-b46c664ba71e|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4",
+        ""
+      ],
+      [
         "pin_to_pin|1460500|939800|cb601b51-8b84-4dd1-b410-8bbe414e7ea2|0267609d-e967-49c4-aa4b-b46c664ba71e|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/88a6fbe6-41b3-454b-9d65-28a89e2e6ca4",
+        ""
+      ],
+      [
+        "pin_to_pin|1638300|965200|4f66f8b8-60a7-4631-831d-c962eae328ba|1159734d-82b0-4afb-9d84-eacf26cd4df4|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a",
         ""
       ],
       [
@@ -344,6 +356,10 @@
       ],
       [
         "power_pin_not_driven|1638300|901700|4d1b6028-9232-4161-b43c-487c7fcb6645|00000000-0000-0000-0000-000000000000|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|1638300|901700|b29c3d6b-3ab3-423e-a963-e89f1a56c6c0|00000000-0000-0000-0000-000000000000|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|/62ffec33-ae93-49a8-bfe6-566578dd8e82/339cf5c4-0941-46e9-ae9d-1b8a36e1ad6a|",
         ""
       ]
     ],
